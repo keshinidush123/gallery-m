@@ -1,0 +1,209 @@
+<resources>
+    <string name="app_name">ૐ</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_pictures">Pictures</string>
+    <string name="nav_albums">Albums</string>
+    <string name="nav_collections">Collections</string>
+    <string name="nav_menu">Menu</string>
+
+    <!-- Common Actions -->
+    <string name="action_search">Search</string>
+    <string name="action_more">More</string>
+    <string name="action_back">Back</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_save">Save</string>
+    <string name="action_save_copy">Save a copy</string>
+    <string name="action_overwrite">Overwrite original</string>
+    <string name="action_share">Share</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_restore">Restore</string>
+    <string name="action_delete_forever">Delete permanently</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_ai">AI</string>
+    <string name="action_favourite">Favourite</string>
+    <string name="action_unfavourite">Remove favourite</string>
+    <string name="action_create">Create</string>
+    <string name="action_done">Done</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_redo">Redo</string>
+    <string name="action_grant_permission">Allow access</string>
+    <string name="action_allow_all">Allow access to all photos</string>
+    <string name="action_open_settings">Open settings</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_add_album">New album</string>
+    <string name="action_select_all">Select all</string>
+    <string name="action_close">Close</string>
+
+    <!-- Pictures Tab -->
+    <string name="pictures_title">Pictures</string>
+    <string name="pictures_all">All</string>
+    <string name="pictures_today">Today</string>
+    <string name="pictures_yesterday">Yesterday</string>
+    <string name="pictures_partial_access_banner">Showing selected photos only</string>
+    <string name="pictures_empty_title">Your gallery is empty</string>
+    <string name="pictures_empty_subtitle">Photos and videos on your device will appear here automatically, sorted by date.</string>
+    <string name="pictures_permission_title">Access your photos &amp; videos</string>
+    <string name="pictures_permission_subtitle">Gallery works 100% offline. Grant media access to browse, organize, edit, and protect photos stored on your device.</string>
+    <string name="pictures_selected_count">%1$d selected</string>
+    <string name="pictures_error_title">Could not load media</string>
+    <string name="pictures_column_hint">%1$d columns</string>
+
+    <!-- Albums Tab -->
+    <string name="albums_title">Albums</string>
+    <string name="albums_essential">Essential albums</string>
+    <string name="albums_my_albums">My albums</string>
+    <string name="albums_create_title">Create new album</string>
+    <string name="albums_name_hint">Album name</string>
+    <string name="albums_quick_actions">Quick actions</string>
+    <string name="album_camera">Camera</string>
+    <string name="album_screenshots">Screenshots</string>
+    <string name="album_videos">Videos</string>
+    <string name="album_audio">Audio</string>
+    <string name="album_video_to_audio">Video to Audio</string>
+    <string name="album_compressor">Compressor</string>
+    <string name="album_file_manager">File Manager</string>
+    <string name="album_tools_section">Tools &amp; files</string>
+    <string name="album_downloads">Downloads</string>
+    <string name="album_favourites">Favourites</string>
+    <string name="album_recent">Recent</string>
+    <string name="album_whatsapp">WhatsApp Images</string>
+    <string name="album_shot_types">Shot types</string>
+    <string name="album_private">Private album</string>
+    <string name="album_recycle_bin">Recycle bin</string>
+    <string name="album_settings">Settings</string>
+    <string name="album_studio">Studio</string>
+    <string name="albums_item_count">%1$d items</string>
+    <string name="albums_empty_title">No albums yet</string>
+    <string name="albums_empty_subtitle">Create a custom album or take photos to populate smart albums.</string>
+    <string name="albums_view_grid">Grid view</string>
+    <string name="albums_view_list">List view</string>
+    <string name="albums_sort_name">Sort by name</string>
+    <string name="albums_sort_count">Sort by count</string>
+    <string name="albums_show_hidden">Show hidden albums</string>
+
+    <!-- Collections Tab -->
+    <string name="collections_title">Collections</string>
+    <string name="collections_on_this_day">On this day</string>
+    <string name="collections_on_this_day_subtitle">Rediscover moments captured across your library</string>
+    <string name="collections_people">People &amp; portraits</string>
+    <string name="collections_places">Places</string>
+    <string name="collections_things">Things &amp; nature</string>
+    <string name="collections_documents">Documents</string>
+    <string name="collections_screenshots">Screenshots</string>
+    <string name="collections_empty_title">No memories yet</string>
+    <string name="collections_empty_subtitle">As you capture photos and videos, they are automatically grouped offline into moments, places, and categories.</string>
+
+    <!-- Menu Tab -->
+    <string name="menu_title">Menu</string>
+    <string name="menu_storage_title">Device storage</string>
+    <string name="menu_storage_photos">Photos</string>
+    <string name="menu_storage_videos">Videos</string>
+    <string name="menu_storage_trash">Recycle bin</string>
+    <string name="menu_storage_vault">Private vault</string>
+    <string name="menu_about">About ૐ</string>
+    <string name="menu_privacy_badge">100% Offline · Local only</string>
+
+    <!-- Viewer -->
+    <string name="viewer_info_title">Details</string>
+    <string name="viewer_no_location">No location metadata</string>
+    <string name="viewer_open_map">Open in Maps</string>
+    <string name="viewer_video_speed">Speed</string>
+    <string name="viewer_move_to_trash_confirm">Move this item to Recycle bin? You can restore it within 30 days.</string>
+
+    <!-- Long-press context menu (14 actions) -->
+    <string name="ctx_details">Details</string>
+    <string name="ctx_copy_clipboard">Copy to clipboard</string>
+    <string name="ctx_copy_album">Copy to album</string>
+    <string name="ctx_move_album">Move to album</string>
+    <string name="ctx_shared_album">Add to shared album</string>
+    <string name="ctx_favourite">Add to favourites</string>
+    <string name="ctx_remove_favourite">Remove from favourites</string>
+    <string name="ctx_add_tag">Add tag</string>
+    <string name="ctx_edit_datetime">Edit date and time</string>
+    <string name="ctx_edit_location">Edit location</string>
+    <string name="ctx_set_wallpaper">Set as wallpaper</string>
+    <string name="ctx_move_secure_folder">Move to Secure Folder</string>
+    <string name="ctx_move_private_album">Move to private album</string>
+    <string name="ctx_print">Print</string>
+    <string name="ctx_open_other_window">Open in other window</string>
+
+    <!-- Editor -->
+    <string name="editor_title">Edit</string>
+    <string name="editor_tab_ai_eraser">AI eraser</string>
+    <string name="editor_tab_move">Move</string>
+    <string name="editor_tab_create">Create</string>
+    <string name="editor_tab_style">Style</string>
+    <string name="editor_sub_crop">Crop &amp; Rotate</string>
+    <string name="editor_sub_filters">Filters</string>
+    <string name="editor_sub_adjust">Adjust</string>
+    <string name="editor_sub_draw">Draw</string>
+    <string name="editor_sub_text">Text</string>
+    <string name="editor_ai_hint">Tap or draw around anything you want to erase</string>
+    <string name="editor_ai_apply">Erase object</string>
+    <string name="editor_ai_note">On-device patch &amp; diffusion inpainting (offline)</string>
+    <string name="editor_save_title">Save changes</string>
+    <string name="editor_saved_toast">Saved to Pictures/GalleryEdits</string>
+
+    <!-- Create Studio -->
+    <string name="create_title">Create</string>
+    <string name="create_gif">GIF</string>
+    <string name="create_gif_desc">Animate selected photos into a looping GIF</string>
+    <string name="create_collage">Collage</string>
+    <string name="create_collage_desc">Combine photos into custom styled layouts</string>
+    <string name="create_movie">Movie</string>
+    <string name="create_movie_desc">Slideshow video with Ken-Burns motion</string>
+    <string name="create_pdf">Save as PDF</string>
+    <string name="create_pdf_desc">Export one or more photos as a crisp PDF</string>
+    <string name="create_requires_two">Select at least 2 photos</string>
+    <string name="create_export_success">Saved to device storage</string>
+
+    <!-- Private Album / Secure Folder -->
+    <string name="private_title">Private album</string>
+    <string name="private_setup_title">Create Vault PIN</string>
+    <string name="private_setup_subtitle">Set a 6-digit PIN. Encrypted files are stored exclusively inside app-private storage.</string>
+    <string name="private_unlock_title">Enter Vault PIN</string>
+    <string name="private_unlock_subtitle">Enter your 6-digit PIN to view encrypted photos and videos</string>
+    <string name="private_biometric">Use fingerprint / face</string>
+    <string name="private_wrong_pin">Incorrect PIN. Please try again.</string>
+    <string name="private_pin_mismatch">PINs did not match. Try again.</string>
+    <string name="private_confirm_pin">Confirm your PIN</string>
+    <string name="private_empty_title">Vault is empty</string>
+    <string name="private_empty_subtitle">Move photos here from any album or long-press menu to encrypt and hide them.</string>
+    <string name="private_lock_now">Lock vault</string>
+    <string name="private_auto_lock_note">AES-256 encrypted · Auto-locks after 60s in background</string>
+    <string name="private_export_restore">Unhide to gallery</string>
+
+    <!-- Recycle Bin -->
+    <string name="trash_title">Recycle bin</string>
+    <string name="trash_banner">Items are permanently deleted after 30 days automatically.</string>
+    <string name="trash_empty_bin">Empty bin</string>
+    <string name="trash_empty_title">Recycle bin is empty</string>
+    <string name="trash_empty_subtitle">Deleted photos and videos stay here for 30 days so you can restore them anytime.</string>
+    <string name="trash_days_left">%1$d days left</string>
+
+    <!-- Search -->
+    <string name="search_hint">Search photos, albums, tags…</string>
+    <string name="search_type_all">All</string>
+    <string name="search_type_photos">Photos</string>
+    <string name="search_type_videos">Videos</string>
+    <string name="search_type_gif">GIF</string>
+    <string name="search_type_fav">Favourites</string>
+    <string name="search_no_results">No matching media found</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_default_columns">Default grid columns</string>
+    <string name="settings_sort_order">Sort order</string>
+    <string name="settings_theme">Appearance</string>
+    <string name="settings_theme_system">System default</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color">Dynamic color (Material You)</string>
+    <string name="settings_autoplay_videos">Auto-play videos in viewer</string>
+    <string name="settings_show_hidden">Show hidden albums</string>
+    <string name="settings_trash_retention">Recycle bin retention</string>
+    <string name="settings_change_pin">Change Private album PIN</string>
+    <string name="settings_about_version">ૐ 1.0 · Privacy-first offline build</string>
+</resources>

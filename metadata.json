@@ -1,0 +1,6 @@
+{
+  "name": "ૐ",
+  "description": "Fast, offline, privacy-first Android photo and video gallery with smart albums, editor, AI eraser, collage/GIF/movie/PDF studio, private encrypted vault, and 30-day recycle bin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
